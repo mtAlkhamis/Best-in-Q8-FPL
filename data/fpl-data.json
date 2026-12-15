@@ -2,8 +2,8 @@
   "league_id": 14514,
   "start_gw": 1,
   "end_gw": 15,
-  "live_gw": 15,
-  "generated_at": "2026-12-15T07:26:25.457785+00:00",
+  "live_gw": null,
+  "generated_at": "2026-12-15T18:53:41.807457+00:00",
   "manager_gameweek_stats": [
     {
       "gameweek": 1,
@@ -12078,12 +12078,12 @@
       "entry_id": 26303,
       "manager_name": "HAMAD ALKHAMEES",
       "team_name": "20 Times",
-      "gw_points": 71,
-      "cumulative_points": 953,
-      "bench_points": 13,
+      "gw_points": 73,
+      "cumulative_points": 955,
+      "bench_points": 11,
       "team_value": 103.7,
       "bank": 4.0,
-      "overall_rank": 126456,
+      "overall_rank": 138233,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12111,7 +12111,7 @@
       "bench_points": 16,
       "team_value": 103.5,
       "bank": 2.1,
-      "overall_rank": 179344,
+      "overall_rank": 209467,
       "num_transfers": 1,
       "transfer_cost": 0,
       "net_transfer_impact": 4.0,
@@ -12139,7 +12139,7 @@
       "bench_points": 9,
       "team_value": 103.6,
       "bank": 1.6,
-      "overall_rank": 205001,
+      "overall_rank": 237823,
       "num_transfers": 1,
       "transfer_cost": 0,
       "net_transfer_impact": 3.0,
@@ -12162,12 +12162,12 @@
       "entry_id": 4900926,
       "manager_name": "Saud Alkhamis",
       "team_name": "Azooz@Anfield",
-      "gw_points": 64,
-      "cumulative_points": 926,
-      "bench_points": 12,
+      "gw_points": 72,
+      "cumulative_points": 934,
+      "bench_points": 4,
       "team_value": 104.1,
       "bank": 1.9,
-      "overall_rank": 374463,
+      "overall_rank": 322500,
       "num_transfers": 1,
       "transfer_cost": 0,
       "net_transfer_impact": -4.0,
@@ -12195,7 +12195,7 @@
       "bench_points": 9,
       "team_value": 100.0,
       "bank": 0.4,
-      "overall_rank": 383902,
+      "overall_rank": 432333,
       "num_transfers": 3,
       "transfer_cost": 0,
       "net_transfer_impact": -4.0,
@@ -12223,7 +12223,7 @@
       "bench_points": 0,
       "team_value": 104.0,
       "bank": 2.6,
-      "overall_rank": 420857,
+      "overall_rank": 472188,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12251,7 +12251,7 @@
       "bench_points": 19,
       "team_value": 101.6,
       "bank": 1.9,
-      "overall_rank": 446704,
+      "overall_rank": 499980,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12271,43 +12271,15 @@
     },
     {
       "gameweek": 15,
-      "entry_id": 2180361,
-      "manager_name": "Thamer Alhumaidhi",
-      "team_name": "Bo Ya3qoub",
-      "gw_points": 60,
-      "cumulative_points": 916,
-      "bench_points": 6,
-      "team_value": 102.5,
-      "bank": 3.8,
-      "overall_rank": 513513,
-      "num_transfers": 0,
-      "transfer_cost": 0,
-      "net_transfer_impact": 0.0,
-      "transferred_in": "",
-      "transferred_out": "",
-      "transfer_points_in": 0.0,
-      "transfer_points_out": 0.0,
-      "season_transfers_to_date": 13,
-      "chip_played": null,
-      "captain_id": 411,
-      "captain_name": "Haaland",
-      "captain_multiplier": 2,
-      "captain_contribution": 12,
-      "team_link": "https://fantasy.premierleague.com/entry/2180361/event/15",
-      "league_rank": 8,
-      "rank_change": 0.0
-    },
-    {
-      "gameweek": 15,
       "entry_id": 4224105,
       "manager_name": "Ali Alkhamees",
       "team_name": "\u0627\u0645\u0628\u0631\u0627\u0637\u0648\u0631 \u0627\u0644\u0634\u0645\u0633",
-      "gw_points": 28,
-      "cumulative_points": 909,
-      "bench_points": 9,
+      "gw_points": 36,
+      "cumulative_points": 917,
+      "bench_points": 1,
       "team_value": 101.4,
       "bank": 2.0,
-      "overall_rank": 637187,
+      "overall_rank": 557952,
       "num_transfers": 1,
       "transfer_cost": 0,
       "net_transfer_impact": 1.0,
@@ -12322,20 +12294,48 @@
       "captain_multiplier": 2,
       "captain_contribution": 6,
       "team_link": "https://fantasy.premierleague.com/entry/4224105/event/15",
+      "league_rank": 8,
+      "rank_change": -6.0
+    },
+    {
+      "gameweek": 15,
+      "entry_id": 2180361,
+      "manager_name": "Thamer Alhumaidhi",
+      "team_name": "Bo Ya3qoub",
+      "gw_points": 60,
+      "cumulative_points": 916,
+      "bench_points": 6,
+      "team_value": 102.5,
+      "bank": 3.8,
+      "overall_rank": 571562,
+      "num_transfers": 0,
+      "transfer_cost": 0,
+      "net_transfer_impact": 0.0,
+      "transferred_in": "",
+      "transferred_out": "",
+      "transfer_points_in": 0.0,
+      "transfer_points_out": 0.0,
+      "season_transfers_to_date": 13,
+      "chip_played": null,
+      "captain_id": 411,
+      "captain_name": "Haaland",
+      "captain_multiplier": 2,
+      "captain_contribution": 12,
+      "team_link": "https://fantasy.premierleague.com/entry/2180361/event/15",
       "league_rank": 9,
-      "rank_change": -7.0
+      "rank_change": -1.0
     },
     {
       "gameweek": 15,
       "entry_id": 971334,
       "manager_name": "Ali Alkhames",
       "team_name": "arsenal",
-      "gw_points": 54,
-      "cumulative_points": 899,
-      "bench_points": 9,
+      "gw_points": 60,
+      "cumulative_points": 905,
+      "bench_points": 3,
       "team_value": 103.4,
       "bank": 0.8,
-      "overall_rank": 842921,
+      "overall_rank": 785869,
       "num_transfers": 2,
       "transfer_cost": 0,
       "net_transfer_impact": -19.0,
@@ -12355,43 +12355,15 @@
     },
     {
       "gameweek": 15,
-      "entry_id": 3393908,
-      "manager_name": "Meshary Alkhamees",
-      "team_name": "Romanista",
-      "gw_points": 71,
-      "cumulative_points": 884,
-      "bench_points": 9,
-      "team_value": 102.0,
-      "bank": 4.4,
-      "overall_rank": 1207323,
-      "num_transfers": 0,
-      "transfer_cost": 0,
-      "net_transfer_impact": 0.0,
-      "transferred_in": "",
-      "transferred_out": "",
-      "transfer_points_in": 0.0,
-      "transfer_points_out": 0.0,
-      "season_transfers_to_date": 13,
-      "chip_played": null,
-      "captain_id": 411,
-      "captain_name": "Haaland",
-      "captain_multiplier": 2,
-      "captain_contribution": 12,
-      "team_link": "https://fantasy.premierleague.com/entry/3393908/event/15",
-      "league_rank": 11,
-      "rank_change": 3.0
-    },
-    {
-      "gameweek": 15,
       "entry_id": 677433,
       "manager_name": "Abdulaziz Al Khamees",
       "team_name": "Bos3yid X11",
-      "gw_points": 70,
-      "cumulative_points": 879,
-      "bench_points": 24,
+      "gw_points": 78,
+      "cumulative_points": 887,
+      "bench_points": 16,
       "team_value": 103.3,
       "bank": 3.4,
-      "overall_rank": 1358101,
+      "overall_rank": 1221391,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12406,8 +12378,36 @@
       "captain_multiplier": 2,
       "captain_contribution": 22,
       "team_link": "https://fantasy.premierleague.com/entry/677433/event/15",
+      "league_rank": 11,
+      "rank_change": 4.0
+    },
+    {
+      "gameweek": 15,
+      "entry_id": 3393908,
+      "manager_name": "Meshary Alkhamees",
+      "team_name": "Romanista",
+      "gw_points": 71,
+      "cumulative_points": 884,
+      "bench_points": 9,
+      "team_value": 102.0,
+      "bank": 4.4,
+      "overall_rank": 1297394,
+      "num_transfers": 0,
+      "transfer_cost": 0,
+      "net_transfer_impact": 0.0,
+      "transferred_in": "",
+      "transferred_out": "",
+      "transfer_points_in": 0.0,
+      "transfer_points_out": 0.0,
+      "season_transfers_to_date": 13,
+      "chip_played": null,
+      "captain_id": 411,
+      "captain_name": "Haaland",
+      "captain_multiplier": 2,
+      "captain_contribution": 12,
+      "team_link": "https://fantasy.premierleague.com/entry/3393908/event/15",
       "league_rank": 12,
-      "rank_change": 3.0
+      "rank_change": 2.0
     },
     {
       "gameweek": 15,
@@ -12419,7 +12419,7 @@
       "bench_points": 11,
       "team_value": 103.8,
       "bank": 2.2,
-      "overall_rank": 1501369,
+      "overall_rank": 1600525,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12447,7 +12447,7 @@
       "bench_points": 0,
       "team_value": 100.5,
       "bank": 0.0,
-      "overall_rank": 1628628,
+      "overall_rank": 1731733,
       "num_transfers": 1,
       "transfer_cost": 0,
       "net_transfer_impact": 1.0,
@@ -12467,43 +12467,15 @@
     },
     {
       "gameweek": 15,
-      "entry_id": 3947636,
-      "manager_name": "nawaf alkhamis",
-      "team_name": "madrak$hesale7",
-      "gw_points": 88,
-      "cumulative_points": 861,
-      "bench_points": 5,
-      "team_value": 101.7,
-      "bank": 1.3,
-      "overall_rank": 1947499,
-      "num_transfers": 1,
-      "transfer_cost": 0,
-      "net_transfer_impact": 11.0,
-      "transferred_in": "Mateta",
-      "transferred_out": "Barry",
-      "transfer_points_in": 13.0,
-      "transfer_points_out": 2.0,
-      "season_transfers_to_date": 16,
-      "chip_played": null,
-      "captain_id": 115,
-      "captain_name": "De Cuyper",
-      "captain_multiplier": 2,
-      "captain_contribution": 4,
-      "team_link": "https://fantasy.premierleague.com/entry/3947636/event/15",
-      "league_rank": 15,
-      "rank_change": 5.0
-    },
-    {
-      "gameweek": 15,
       "entry_id": 70811,
       "manager_name": "Madi Alkhamis",
       "team_name": "\u0627\u0644\u0642\u0635\u064a\u0639\u0629 \u064a\u0648\u0646\u0627\u064a\u062a\u062f",
-      "gw_points": 78,
-      "cumulative_points": 859,
-      "bench_points": 12,
+      "gw_points": 86,
+      "cumulative_points": 867,
+      "bench_points": 4,
       "team_value": 102.4,
       "bank": 0.7,
-      "overall_rank": 2001288,
+      "overall_rank": 1827392,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12518,8 +12490,36 @@
       "captain_multiplier": 2,
       "captain_contribution": 40,
       "team_link": "https://fantasy.premierleague.com/entry/70811/event/15",
+      "league_rank": 15,
+      "rank_change": 4.0
+    },
+    {
+      "gameweek": 15,
+      "entry_id": 3947636,
+      "manager_name": "nawaf alkhamis",
+      "team_name": "madrak$hesale7",
+      "gw_points": 91,
+      "cumulative_points": 864,
+      "bench_points": 2,
+      "team_value": 101.7,
+      "bank": 1.3,
+      "overall_rank": 1950281,
+      "num_transfers": 1,
+      "transfer_cost": 0,
+      "net_transfer_impact": 11.0,
+      "transferred_in": "Mateta",
+      "transferred_out": "Barry",
+      "transfer_points_in": 13.0,
+      "transfer_points_out": 2.0,
+      "season_transfers_to_date": 16,
+      "chip_played": null,
+      "captain_id": 115,
+      "captain_name": "De Cuyper",
+      "captain_multiplier": 2,
+      "captain_contribution": 4,
+      "team_link": "https://fantasy.premierleague.com/entry/3947636/event/15",
       "league_rank": 16,
-      "rank_change": 3.0
+      "rank_change": 4.0
     },
     {
       "gameweek": 15,
@@ -12531,7 +12531,7 @@
       "bench_points": 12,
       "team_value": 99.9,
       "bank": 0.3,
-      "overall_rank": 2033753,
+      "overall_rank": 2146351,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12551,71 +12551,15 @@
     },
     {
       "gameweek": 15,
-      "entry_id": 7774505,
-      "manager_name": "Naser Alkhamees",
-      "team_name": "Naser",
-      "gw_points": 82,
-      "cumulative_points": 854,
-      "bench_points": 7,
-      "team_value": 100.5,
-      "bank": 3.8,
-      "overall_rank": 2185554,
-      "num_transfers": 0,
-      "transfer_cost": 0,
-      "net_transfer_impact": 0.0,
-      "transferred_in": "",
-      "transferred_out": "",
-      "transfer_points_in": 0.0,
-      "transfer_points_out": 0.0,
-      "season_transfers_to_date": 12,
-      "chip_played": null,
-      "captain_id": 166,
-      "captain_name": "N.Jackson",
-      "captain_multiplier": 2,
-      "captain_contribution": 40,
-      "team_link": "https://fantasy.premierleague.com/entry/7774505/event/15",
-      "league_rank": 18,
-      "rank_change": 3.0
-    },
-    {
-      "gameweek": 15,
-      "entry_id": 3205884,
-      "manager_name": "Khaled Alfahed",
-      "team_name": "KAF",
-      "gw_points": 82,
-      "cumulative_points": 852,
-      "bench_points": 7,
-      "team_value": 102.6,
-      "bank": 0.4,
-      "overall_rank": 2257746,
-      "num_transfers": 0,
-      "transfer_cost": 0,
-      "net_transfer_impact": 0.0,
-      "transferred_in": "",
-      "transferred_out": "",
-      "transfer_points_in": 0.0,
-      "transfer_points_out": 0.0,
-      "season_transfers_to_date": 11,
-      "chip_played": null,
-      "captain_id": 411,
-      "captain_name": "Haaland",
-      "captain_multiplier": 2,
-      "captain_contribution": 12,
-      "team_link": "https://fantasy.premierleague.com/entry/3205884/event/15",
-      "league_rank": 19,
-      "rank_change": 3.0
-    },
-    {
-      "gameweek": 15,
       "entry_id": 6397101,
       "manager_name": "Abdullah Alsultan",
       "team_name": "Abdullah Alsultan",
-      "gw_points": 83,
-      "cumulative_points": 850,
-      "bench_points": 26,
+      "gw_points": 89,
+      "cumulative_points": 856,
+      "bench_points": 20,
       "team_value": 103.2,
       "bank": 1.1,
-      "overall_rank": 2338394,
+      "overall_rank": 2225445,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12630,8 +12574,64 @@
       "captain_multiplier": 2,
       "captain_contribution": 40,
       "team_link": "https://fantasy.premierleague.com/entry/6397101/event/15",
+      "league_rank": 18,
+      "rank_change": 6.0
+    },
+    {
+      "gameweek": 15,
+      "entry_id": 7774505,
+      "manager_name": "Naser Alkhamees",
+      "team_name": "Naser",
+      "gw_points": 82,
+      "cumulative_points": 854,
+      "bench_points": 7,
+      "team_value": 100.5,
+      "bank": 3.8,
+      "overall_rank": 2301372,
+      "num_transfers": 0,
+      "transfer_cost": 0,
+      "net_transfer_impact": 0.0,
+      "transferred_in": "",
+      "transferred_out": "",
+      "transfer_points_in": 0.0,
+      "transfer_points_out": 0.0,
+      "season_transfers_to_date": 12,
+      "chip_played": null,
+      "captain_id": 166,
+      "captain_name": "N.Jackson",
+      "captain_multiplier": 2,
+      "captain_contribution": 40,
+      "team_link": "https://fantasy.premierleague.com/entry/7774505/event/15",
+      "league_rank": 19,
+      "rank_change": 2.0
+    },
+    {
+      "gameweek": 15,
+      "entry_id": 3205884,
+      "manager_name": "Khaled Alfahed",
+      "team_name": "KAF",
+      "gw_points": 82,
+      "cumulative_points": 852,
+      "bench_points": 7,
+      "team_value": 102.6,
+      "bank": 0.4,
+      "overall_rank": 2374839,
+      "num_transfers": 0,
+      "transfer_cost": 0,
+      "net_transfer_impact": 0.0,
+      "transferred_in": "",
+      "transferred_out": "",
+      "transfer_points_in": 0.0,
+      "transfer_points_out": 0.0,
+      "season_transfers_to_date": 11,
+      "chip_played": null,
+      "captain_id": 411,
+      "captain_name": "Haaland",
+      "captain_multiplier": 2,
+      "captain_contribution": 12,
+      "team_link": "https://fantasy.premierleague.com/entry/3205884/event/15",
       "league_rank": 20,
-      "rank_change": 4.0
+      "rank_change": 2.0
     },
     {
       "gameweek": 15,
@@ -12643,7 +12643,7 @@
       "bench_points": 1,
       "team_value": 101.6,
       "bank": 0.2,
-      "overall_rank": 2383720,
+      "overall_rank": 2502524,
       "num_transfers": 4,
       "transfer_cost": 0,
       "net_transfer_impact": 1.0,
@@ -12666,12 +12666,12 @@
       "entry_id": 574859,
       "manager_name": "Turki Alkhamis",
       "team_name": "Q8 Dream",
-      "gw_points": 30,
-      "cumulative_points": 838,
-      "bench_points": 10,
+      "gw_points": 36,
+      "cumulative_points": 844,
+      "bench_points": 4,
       "team_value": 103.2,
       "bank": 0.5,
-      "overall_rank": 2819706,
+      "overall_rank": 2696733,
       "num_transfers": 1,
       "transfer_cost": 0,
       "net_transfer_impact": 2.0,
@@ -12694,12 +12694,12 @@
       "entry_id": 3581670,
       "manager_name": "Nasser T Alkhamis",
       "team_name": "Shadow Strikers",
-      "gw_points": 46,
-      "cumulative_points": 836,
-      "bench_points": 5,
+      "gw_points": 50,
+      "cumulative_points": 840,
+      "bench_points": 1,
       "team_value": 100.3,
       "bank": 1.7,
-      "overall_rank": 2914932,
+      "overall_rank": 2873267,
       "num_transfers": 3,
       "transfer_cost": 0,
       "net_transfer_impact": 1.0,
@@ -12719,43 +12719,15 @@
     },
     {
       "gameweek": 15,
-      "entry_id": 4949682,
-      "manager_name": "Meshary Abdullah",
-      "team_name": "mshary",
-      "gw_points": 41,
-      "cumulative_points": 810,
-      "bench_points": 0,
-      "team_value": 102.1,
-      "bank": 1.2,
-      "overall_rank": 4033439,
-      "num_transfers": 0,
-      "transfer_cost": 0,
-      "net_transfer_impact": null,
-      "transferred_in": "",
-      "transferred_out": "",
-      "transfer_points_in": null,
-      "transfer_points_out": null,
-      "season_transfers_to_date": 13,
-      "chip_played": "freehit",
-      "captain_id": 426,
-      "captain_name": "B.Fernandes",
-      "captain_multiplier": 2,
-      "captain_contribution": 6,
-      "team_link": "https://fantasy.premierleague.com/entry/4949682/event/15",
-      "league_rank": 24,
-      "rank_change": -1.0
-    },
-    {
-      "gameweek": 15,
       "entry_id": 1272313,
       "manager_name": "fahad alsha6y",
       "team_name": "Liverpool",
-      "gw_points": 49,
-      "cumulative_points": 806,
-      "bench_points": 18,
+      "gw_points": 67,
+      "cumulative_points": 824,
+      "bench_points": 0,
       "team_value": 101.3,
       "bank": 0.4,
-      "overall_rank": 4201758,
+      "overall_rank": 3541014,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12770,8 +12742,36 @@
       "captain_multiplier": 2,
       "captain_contribution": 12,
       "team_link": "https://fantasy.premierleague.com/entry/1272313/event/15",
+      "league_rank": 24,
+      "rank_change": 1.0
+    },
+    {
+      "gameweek": 15,
+      "entry_id": 4949682,
+      "manager_name": "Meshary Abdullah",
+      "team_name": "mshary",
+      "gw_points": 40,
+      "cumulative_points": 809,
+      "bench_points": 1,
+      "team_value": 102.1,
+      "bank": 1.2,
+      "overall_rank": 4211607,
+      "num_transfers": 0,
+      "transfer_cost": 0,
+      "net_transfer_impact": null,
+      "transferred_in": "",
+      "transferred_out": "",
+      "transfer_points_in": null,
+      "transfer_points_out": null,
+      "season_transfers_to_date": 13,
+      "chip_played": "freehit",
+      "captain_id": 426,
+      "captain_name": "B.Fernandes",
+      "captain_multiplier": 2,
+      "captain_contribution": 6,
+      "team_link": "https://fantasy.premierleague.com/entry/4949682/event/15",
       "league_rank": 25,
-      "rank_change": 0.0
+      "rank_change": -2.0
     },
     {
       "gameweek": 15,
@@ -12783,7 +12783,7 @@
       "bench_points": 6,
       "team_value": 98.6,
       "bank": 0.2,
-      "overall_rank": 4760097,
+      "overall_rank": 4896279,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12806,12 +12806,12 @@
       "entry_id": 6529579,
       "manager_name": "Mohammad R",
       "team_name": "Mohammad's Team",
-      "gw_points": 51,
-      "cumulative_points": 762,
-      "bench_points": 14,
+      "gw_points": 53,
+      "cumulative_points": 764,
+      "bench_points": 12,
       "team_value": 100.8,
       "bank": 0.8,
-      "overall_rank": 6055964,
+      "overall_rank": 6111673,
       "num_transfers": 2,
       "transfer_cost": 0,
       "net_transfer_impact": -25.0,
@@ -12834,12 +12834,12 @@
       "entry_id": 8963678,
       "manager_name": "Mohammed Al-Khamees",
       "team_name": "Bokhamee$$",
-      "gw_points": 36,
-      "cumulative_points": 680,
-      "bench_points": 1,
+      "gw_points": 37,
+      "cumulative_points": 681,
+      "bench_points": 0,
       "team_value": 99.5,
       "bank": 1.3,
-      "overall_rank": 8570585,
+      "overall_rank": 8655980,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12859,6 +12859,34 @@
     },
     {
       "gameweek": 15,
+      "entry_id": 2948045,
+      "manager_name": "Abdullah Alkhamees",
+      "team_name": "Nerds FC",
+      "gw_points": 37,
+      "cumulative_points": 643,
+      "bench_points": 1,
+      "team_value": 98.2,
+      "bank": 0.0,
+      "overall_rank": 9394919,
+      "num_transfers": 0,
+      "transfer_cost": 0,
+      "net_transfer_impact": 0.0,
+      "transferred_in": "",
+      "transferred_out": "",
+      "transfer_points_in": 0.0,
+      "transfer_points_out": 0.0,
+      "season_transfers_to_date": 0,
+      "chip_played": null,
+      "captain_id": 55,
+      "captain_name": "Watkins",
+      "captain_multiplier": 0,
+      "captain_contribution": 0,
+      "team_link": "https://fantasy.premierleague.com/entry/2948045/event/15",
+      "league_rank": 29,
+      "rank_change": 0.0
+    },
+    {
+      "gameweek": 15,
       "entry_id": 10108289,
       "manager_name": "Sami Alkhamis",
       "team_name": "samixmanutd1234",
@@ -12867,7 +12895,7 @@
       "bench_points": 5,
       "team_value": 100.4,
       "bank": 0.9,
-      "overall_rank": 9464519,
+      "overall_rank": 9549562,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12882,8 +12910,8 @@
       "captain_multiplier": 2,
       "captain_contribution": 12,
       "team_link": "https://fantasy.premierleague.com/entry/10108289/event/15",
-      "league_rank": 29,
-      "rank_change": 2.0
+      "league_rank": 30,
+      "rank_change": 1.0
     },
     {
       "gameweek": 15,
@@ -12895,7 +12923,7 @@
       "bench_points": 13,
       "team_value": 98.2,
       "bank": 5.2,
-      "overall_rank": 9514598,
+      "overall_rank": 9598403,
       "num_transfers": 0,
       "transfer_cost": 0,
       "net_transfer_impact": 0.0,
@@ -12910,36 +12938,8 @@
       "captain_multiplier": 2,
       "captain_contribution": 2,
       "team_link": "https://fantasy.premierleague.com/entry/7667973/event/15",
-      "league_rank": 30,
-      "rank_change": 0.0
-    },
-    {
-      "gameweek": 15,
-      "entry_id": 2948045,
-      "manager_name": "Abdullah Alkhamees",
-      "team_name": "Nerds FC",
-      "gw_points": 24,
-      "cumulative_points": 630,
-      "bench_points": 13,
-      "team_value": 98.2,
-      "bank": 0.0,
-      "overall_rank": 9518665,
-      "num_transfers": 0,
-      "transfer_cost": 0,
-      "net_transfer_impact": 0.0,
-      "transferred_in": "",
-      "transferred_out": "",
-      "transfer_points_in": 0.0,
-      "transfer_points_out": 0.0,
-      "season_transfers_to_date": 0,
-      "chip_played": null,
-      "captain_id": 55,
-      "captain_name": "Watkins",
-      "captain_multiplier": 2,
-      "captain_contribution": 0,
-      "team_link": "https://fantasy.premierleague.com/entry/2948045/event/15",
       "league_rank": 31,
-      "rank_change": -2.0
+      "rank_change": -1.0
     }
   ],
   "player_gameweek_popularity": [
@@ -13485,15 +13485,6 @@
     },
     {
       "gameweek": 1,
-      "player_id": 233,
-      "player_name": "Mykolenko",
-      "times_owned": 1,
-      "pct_owned": 3.4,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 1,
       "player_id": 229,
       "player_name": "Tarkowski",
       "times_owned": 2,
@@ -13505,6 +13496,15 @@
       "gameweek": 1,
       "player_id": 304,
       "player_name": "O'Shea",
+      "times_owned": 1,
+      "pct_owned": 3.4,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 1,
+      "player_id": 233,
+      "player_name": "Mykolenko",
       "times_owned": 1,
       "pct_owned": 3.4,
       "times_captained": 0,
@@ -13532,6 +13532,24 @@
       "gameweek": 1,
       "player_id": 334,
       "player_name": "Muharemovi\u0107",
+      "times_owned": 1,
+      "pct_owned": 3.4,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 1,
+      "player_id": 32,
+      "player_name": "Cash",
+      "times_owned": 1,
+      "pct_owned": 3.4,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 1,
+      "player_id": 473,
+      "player_name": "Aina",
       "times_owned": 1,
       "pct_owned": 3.4,
       "times_captained": 0,
@@ -13584,24 +13602,6 @@
     },
     {
       "gameweek": 1,
-      "player_id": 32,
-      "player_name": "Cash",
-      "times_owned": 1,
-      "pct_owned": 3.4,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 1,
-      "player_id": 473,
-      "player_name": "Aina",
-      "times_owned": 1,
-      "pct_owned": 3.4,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 1,
       "player_id": 236,
       "player_name": "Dewsbury-Hall",
       "times_owned": 1,
@@ -13638,10 +13638,10 @@
     },
     {
       "gameweek": 1,
-      "player_id": 321,
-      "player_name": "Walle Egeli",
-      "times_owned": 1,
-      "pct_owned": 3.4,
+      "player_id": 388,
+      "player_name": "Gu\u00e9hi",
+      "times_owned": 3,
+      "pct_owned": 10.3,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -13651,6 +13651,24 @@
       "player_name": "Frimpong",
       "times_owned": 2,
       "pct_owned": 6.9,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 1,
+      "player_id": 489,
+      "player_name": "Yates",
+      "times_owned": 1,
+      "pct_owned": 3.4,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 1,
+      "player_id": 321,
+      "player_name": "Walle Egeli",
+      "times_owned": 1,
+      "pct_owned": 3.4,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -13678,24 +13696,6 @@
       "player_name": "A.Becker",
       "times_owned": 2,
       "pct_owned": 6.9,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 1,
-      "player_id": 388,
-      "player_name": "Gu\u00e9hi",
-      "times_owned": 3,
-      "pct_owned": 10.3,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 1,
-      "player_id": 489,
-      "player_name": "Yates",
-      "times_owned": 1,
-      "pct_owned": 3.4,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -13818,6 +13818,42 @@
     },
     {
       "gameweek": 1,
+      "player_id": 452,
+      "player_name": "Bruno G.",
+      "times_owned": 1,
+      "pct_owned": 3.4,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 1,
+      "player_id": 533,
+      "player_name": "Mukiele",
+      "times_owned": 1,
+      "pct_owned": 3.4,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 1,
+      "player_id": 25,
+      "player_name": "Gy\u00f6keres",
+      "times_owned": 2,
+      "pct_owned": 6.9,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 1,
+      "player_id": 251,
+      "player_name": "Lecomte",
+      "times_owned": 1,
+      "pct_owned": 3.4,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 1,
       "player_id": 142,
       "player_name": "James",
       "times_owned": 1,
@@ -13838,42 +13874,6 @@
       "gameweek": 1,
       "player_id": 400,
       "player_name": "Doku",
-      "times_owned": 1,
-      "pct_owned": 3.4,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 1,
-      "player_id": 25,
-      "player_name": "Gy\u00f6keres",
-      "times_owned": 2,
-      "pct_owned": 6.9,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 1,
-      "player_id": 452,
-      "player_name": "Bruno G.",
-      "times_owned": 1,
-      "pct_owned": 3.4,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 1,
-      "player_id": 533,
-      "player_name": "Mukiele",
-      "times_owned": 1,
-      "pct_owned": 3.4,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 1,
-      "player_id": 251,
-      "player_name": "Lecomte",
       "times_owned": 1,
       "pct_owned": 3.4,
       "times_captained": 0,
@@ -14412,6 +14412,33 @@
     },
     {
       "gameweek": 2,
+      "player_id": 229,
+      "player_name": "Tarkowski",
+      "times_owned": 2,
+      "pct_owned": 6.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 2,
+      "player_id": 304,
+      "player_name": "O'Shea",
+      "times_owned": 1,
+      "pct_owned": 3.3,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 2,
+      "player_id": 565,
+      "player_name": "M.Sangar\u00e9",
+      "times_owned": 1,
+      "pct_owned": 3.3,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 2,
       "player_id": 586,
       "player_name": "Mendy",
       "times_owned": 1,
@@ -14466,33 +14493,6 @@
     },
     {
       "gameweek": 2,
-      "player_id": 229,
-      "player_name": "Tarkowski",
-      "times_owned": 2,
-      "pct_owned": 6.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 2,
-      "player_id": 304,
-      "player_name": "O'Shea",
-      "times_owned": 1,
-      "pct_owned": 3.3,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 2,
-      "player_id": 565,
-      "player_name": "M.Sangar\u00e9",
-      "times_owned": 1,
-      "pct_owned": 3.3,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 2,
       "player_id": 226,
       "player_name": "Pickford",
       "times_owned": 1,
@@ -14522,6 +14522,24 @@
       "gameweek": 2,
       "player_id": 334,
       "player_name": "Muharemovi\u0107",
+      "times_owned": 1,
+      "pct_owned": 3.3,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 2,
+      "player_id": 32,
+      "player_name": "Cash",
+      "times_owned": 1,
+      "pct_owned": 3.3,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 2,
+      "player_id": 473,
+      "player_name": "Aina",
       "times_owned": 1,
       "pct_owned": 3.3,
       "times_captained": 0,
@@ -14574,24 +14592,6 @@
     },
     {
       "gameweek": 2,
-      "player_id": 32,
-      "player_name": "Cash",
-      "times_owned": 1,
-      "pct_owned": 3.3,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 2,
-      "player_id": 473,
-      "player_name": "Aina",
-      "times_owned": 1,
-      "pct_owned": 3.3,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 2,
       "player_id": 236,
       "player_name": "Dewsbury-Hall",
       "times_owned": 1,
@@ -14628,10 +14628,10 @@
     },
     {
       "gameweek": 2,
-      "player_id": 321,
-      "player_name": "Walle Egeli",
-      "times_owned": 1,
-      "pct_owned": 3.3,
+      "player_id": 388,
+      "player_name": "Gu\u00e9hi",
+      "times_owned": 3,
+      "pct_owned": 10.0,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -14641,6 +14641,15 @@
       "player_name": "Frimpong",
       "times_owned": 2,
       "pct_owned": 6.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 2,
+      "player_id": 321,
+      "player_name": "Walle Egeli",
+      "times_owned": 1,
+      "pct_owned": 3.3,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -14666,15 +14675,6 @@
       "gameweek": 2,
       "player_id": 350,
       "player_name": "A.Becker",
-      "times_owned": 3,
-      "pct_owned": 10.0,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 2,
-      "player_id": 388,
-      "player_name": "Gu\u00e9hi",
       "times_owned": 3,
       "pct_owned": 10.0,
       "times_captained": 0,
@@ -14826,33 +14826,6 @@
     },
     {
       "gameweek": 2,
-      "player_id": 142,
-      "player_name": "James",
-      "times_owned": 1,
-      "pct_owned": 3.3,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 2,
-      "player_id": 527,
-      "player_name": "Richarlison",
-      "times_owned": 1,
-      "pct_owned": 3.3,
-      "times_captained": 1,
-      "pct_captained": 3.3
-    },
-    {
-      "gameweek": 2,
-      "player_id": 25,
-      "player_name": "Gy\u00f6keres",
-      "times_owned": 2,
-      "pct_owned": 6.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 2,
       "player_id": 452,
       "player_name": "Bruno G.",
       "times_owned": 1,
@@ -14868,6 +14841,33 @@
       "pct_owned": 3.3,
       "times_captained": 0,
       "pct_captained": 0.0
+    },
+    {
+      "gameweek": 2,
+      "player_id": 25,
+      "player_name": "Gy\u00f6keres",
+      "times_owned": 2,
+      "pct_owned": 6.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 2,
+      "player_id": 142,
+      "player_name": "James",
+      "times_owned": 1,
+      "pct_owned": 3.3,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 2,
+      "player_id": 527,
+      "player_name": "Richarlison",
+      "times_owned": 1,
+      "pct_owned": 3.3,
+      "times_captained": 1,
+      "pct_captained": 3.3
     },
     {
       "gameweek": 3,
@@ -15339,15 +15339,6 @@
     },
     {
       "gameweek": 3,
-      "player_id": 593,
-      "player_name": "Dedi\u0107",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
       "player_id": 4,
       "player_name": "Gabriel",
       "times_owned": 3,
@@ -15370,6 +15361,15 @@
       "player_name": "Hughes",
       "times_owned": 4,
       "pct_owned": 12.9,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 593,
+      "player_name": "Dedi\u0107",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -15456,24 +15456,6 @@
     },
     {
       "gameweek": 3,
-      "player_id": 387,
-      "player_name": "O'Reilly",
-      "times_owned": 2,
-      "pct_owned": 6.5,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
-      "player_id": 233,
-      "player_name": "Mykolenko",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
       "player_id": 229,
       "player_name": "Tarkowski",
       "times_owned": 2,
@@ -15496,6 +15478,24 @@
       "player_name": "M.Sangar\u00e9",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 387,
+      "player_name": "O'Reilly",
+      "times_owned": 2,
+      "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 233,
+      "player_name": "Mykolenko",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -15539,6 +15539,24 @@
       "gameweek": 3,
       "player_id": 334,
       "player_name": "Muharemovi\u0107",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 32,
+      "player_name": "Cash",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 473,
+      "player_name": "Aina",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -15591,24 +15609,6 @@
     },
     {
       "gameweek": 3,
-      "player_id": 32,
-      "player_name": "Cash",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
-      "player_id": 473,
-      "player_name": "Aina",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
       "player_id": 236,
       "player_name": "Dewsbury-Hall",
       "times_owned": 1,
@@ -15645,6 +15645,15 @@
     },
     {
       "gameweek": 3,
+      "player_id": 388,
+      "player_name": "Gu\u00e9hi",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
       "player_id": 357,
       "player_name": "Frimpong",
       "times_owned": 2,
@@ -15665,15 +15674,6 @@
       "gameweek": 3,
       "player_id": 350,
       "player_name": "A.Becker",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
-      "player_id": 388,
-      "player_name": "Gu\u00e9hi",
       "times_owned": 3,
       "pct_owned": 9.7,
       "times_captained": 0,
@@ -15798,64 +15798,10 @@
     },
     {
       "gameweek": 3,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
-      "player_id": 332,
-      "player_name": "Justin",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
       "player_id": 384,
       "player_name": "Donnarumma",
       "times_owned": 2,
       "pct_owned": 6.5,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
-      "player_id": 142,
-      "player_name": "James",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
-      "player_id": 527,
-      "player_name": "Richarlison",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 3,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -15890,6 +15836,60 @@
       "gameweek": 3,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 332,
+      "player_name": "Justin",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 142,
+      "player_name": "James",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 527,
+      "player_name": "Richarlison",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 3,
+      "player_id": 208,
+      "player_name": "Sarr",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -16347,15 +16347,6 @@
     },
     {
       "gameweek": 4,
-      "player_id": 593,
-      "player_name": "Dedi\u0107",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
       "player_id": 4,
       "player_name": "Gabriel",
       "times_owned": 3,
@@ -16383,6 +16374,15 @@
     },
     {
       "gameweek": 4,
+      "player_id": 593,
+      "player_name": "Dedi\u0107",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
       "player_id": 242,
       "player_name": "George",
       "times_owned": 1,
@@ -16401,15 +16401,6 @@
     },
     {
       "gameweek": 4,
-      "player_id": 10,
-      "player_name": "White",
-      "times_owned": 5,
-      "pct_owned": 16.1,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
       "player_id": 544,
       "player_name": "Xhaka",
       "times_owned": 1,
@@ -16423,6 +16414,15 @@
       "player_name": "Hall",
       "times_owned": 1,
       "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 10,
+      "player_name": "White",
+      "times_owned": 5,
+      "pct_owned": 16.1,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -16482,24 +16482,6 @@
     },
     {
       "gameweek": 4,
-      "player_id": 204,
-      "player_name": "Mitchell",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
-      "player_id": 469,
-      "player_name": "N.Williams",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
       "player_id": 229,
       "player_name": "Tarkowski",
       "times_owned": 2,
@@ -16527,6 +16509,24 @@
     },
     {
       "gameweek": 4,
+      "player_id": 204,
+      "player_name": "Mitchell",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 469,
+      "player_name": "N.Williams",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
       "player_id": 226,
       "player_name": "Pickford",
       "times_owned": 1,
@@ -16547,6 +16547,24 @@
       "gameweek": 4,
       "player_id": 503,
       "player_name": "Van de Ven",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 32,
+      "player_name": "Cash",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 473,
+      "player_name": "Aina",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -16599,24 +16617,6 @@
     },
     {
       "gameweek": 4,
-      "player_id": 32,
-      "player_name": "Cash",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
-      "player_id": 473,
-      "player_name": "Aina",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
       "player_id": 236,
       "player_name": "Dewsbury-Hall",
       "times_owned": 1,
@@ -16662,10 +16662,10 @@
     },
     {
       "gameweek": 4,
-      "player_id": 321,
-      "player_name": "Walle Egeli",
-      "times_owned": 1,
-      "pct_owned": 3.2,
+      "player_id": 388,
+      "player_name": "Gu\u00e9hi",
+      "times_owned": 3,
+      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -16675,6 +16675,24 @@
       "player_name": "Frimpong",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 11,
+      "player_name": "Mosquera",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 321,
+      "player_name": "Walle Egeli",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -16693,24 +16711,6 @@
       "player_name": "A.Becker",
       "times_owned": 3,
       "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
-      "player_id": 388,
-      "player_name": "Gu\u00e9hi",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
-      "player_id": 11,
-      "player_name": "Mosquera",
-      "times_owned": 1,
-      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -16833,73 +16833,10 @@
     },
     {
       "gameweek": 4,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
-      "player_id": 332,
-      "player_name": "Justin",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
       "player_id": 384,
       "player_name": "Donnarumma",
       "times_owned": 2,
       "pct_owned": 6.5,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
-      "player_id": 142,
-      "player_name": "James",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
-      "player_id": 527,
-      "player_name": "Richarlison",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 4,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -16934,6 +16871,69 @@
       "gameweek": 4,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 332,
+      "player_name": "Justin",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 142,
+      "player_name": "James",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 527,
+      "player_name": "Richarlison",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 4,
+      "player_id": 208,
+      "player_name": "Sarr",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -17463,15 +17463,6 @@
     },
     {
       "gameweek": 5,
-      "player_id": 268,
-      "player_name": "King",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
       "player_id": 449,
       "player_name": "Hall",
       "times_owned": 1,
@@ -17492,6 +17483,15 @@
       "gameweek": 5,
       "player_id": 469,
       "player_name": "N.Williams",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 268,
+      "player_name": "King",
       "times_owned": 3,
       "pct_owned": 9.7,
       "times_captained": 0,
@@ -17553,15 +17553,6 @@
     },
     {
       "gameweek": 5,
-      "player_id": 204,
-      "player_name": "Mitchell",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
       "player_id": 304,
       "player_name": "O'Shea",
       "times_owned": 1,
@@ -17575,6 +17566,15 @@
       "player_name": "M.Sangar\u00e9",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 204,
+      "player_name": "Mitchell",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -17609,6 +17609,24 @@
       "gameweek": 5,
       "player_id": 503,
       "player_name": "Van de Ven",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 32,
+      "player_name": "Cash",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 455,
+      "player_name": "Tonali",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -17661,24 +17679,6 @@
     },
     {
       "gameweek": 5,
-      "player_id": 32,
-      "player_name": "Cash",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
-      "player_id": 455,
-      "player_name": "Tonali",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
       "player_id": 272,
       "player_name": "Kusi-Asare",
       "times_owned": 2,
@@ -17717,6 +17717,42 @@
       "gameweek": 5,
       "player_id": 412,
       "player_name": "Lammens",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 388,
+      "player_name": "Gu\u00e9hi",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 357,
+      "player_name": "Frimpong",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 279,
+      "player_name": "Ajayi",
+      "times_owned": 2,
+      "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 286,
+      "player_name": "Belloumi",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -17764,42 +17800,6 @@
       "player_name": "Tzolakis",
       "times_owned": 2,
       "pct_owned": 6.5,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
-      "player_id": 388,
-      "player_name": "Gu\u00e9hi",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
-      "player_id": 357,
-      "player_name": "Frimpong",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
-      "player_id": 279,
-      "player_name": "Ajayi",
-      "times_owned": 2,
-      "pct_owned": 6.5,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
-      "player_id": 286,
-      "player_name": "Belloumi",
-      "times_owned": 1,
-      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -17940,64 +17940,10 @@
     },
     {
       "gameweek": 5,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
-      "player_id": 332,
-      "player_name": "Justin",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
       "player_id": 384,
       "player_name": "Donnarumma",
       "times_owned": 2,
       "pct_owned": 6.5,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
-      "player_id": 142,
-      "player_name": "James",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 5,
-      "player_id": 316,
-      "player_name": "Emersonn",
-      "times_owned": 1,
-      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -18032,6 +17978,60 @@
       "gameweek": 5,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 332,
+      "player_name": "Justin",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 142,
+      "player_name": "James",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 208,
+      "player_name": "Sarr",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 5,
+      "player_id": 316,
+      "player_name": "Emersonn",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -18453,15 +18453,6 @@
     },
     {
       "gameweek": 6,
-      "player_id": 557,
-      "player_name": "Tzolis",
-      "times_owned": 2,
-      "pct_owned": 6.5,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
       "player_id": 4,
       "player_name": "Gabriel",
       "times_owned": 3,
@@ -18507,6 +18498,15 @@
     },
     {
       "gameweek": 6,
+      "player_id": 557,
+      "player_name": "Tzolis",
+      "times_owned": 2,
+      "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
       "player_id": 229,
       "player_name": "Tarkowski",
       "times_owned": 5,
@@ -18534,24 +18534,6 @@
     },
     {
       "gameweek": 6,
-      "player_id": 68,
-      "player_name": "Tavernier",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
-      "player_id": 268,
-      "player_name": "King",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
       "player_id": 544,
       "player_name": "Xhaka",
       "times_owned": 1,
@@ -18572,6 +18554,24 @@
       "gameweek": 6,
       "player_id": 469,
       "player_name": "N.Williams",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
+      "player_id": 68,
+      "player_name": "Tavernier",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
+      "player_id": 268,
+      "player_name": "King",
       "times_owned": 3,
       "pct_owned": 9.7,
       "times_captained": 0,
@@ -18624,24 +18624,6 @@
     },
     {
       "gameweek": 6,
-      "player_id": 204,
-      "player_name": "Mitchell",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
-      "player_id": 25,
-      "player_name": "Gy\u00f6keres",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
       "player_id": 418,
       "player_name": "Maguire",
       "times_owned": 5,
@@ -18664,6 +18646,24 @@
       "player_name": "M.Sangar\u00e9",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
+      "player_id": 204,
+      "player_name": "Mitchell",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
+      "player_id": 25,
+      "player_name": "Gy\u00f6keres",
+      "times_owned": 3,
+      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -18705,6 +18705,15 @@
     },
     {
       "gameweek": 6,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
       "player_id": 539,
       "player_name": "O'Nien",
       "times_owned": 1,
@@ -18732,15 +18741,6 @@
     },
     {
       "gameweek": 6,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
       "player_id": 272,
       "player_name": "Kusi-Asare",
       "times_owned": 2,
@@ -18763,6 +18763,33 @@
       "player_name": "Lammens",
       "times_owned": 1,
       "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
+      "player_id": 388,
+      "player_name": "Gu\u00e9hi",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
+      "player_id": 357,
+      "player_name": "Frimpong",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
+      "player_id": 279,
+      "player_name": "Ajayi",
+      "times_owned": 2,
+      "pct_owned": 6.5,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -18799,33 +18826,6 @@
       "player_name": "Giles",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
-      "player_id": 388,
-      "player_name": "Gu\u00e9hi",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
-      "player_id": 357,
-      "player_name": "Frimpong",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
-      "player_id": 279,
-      "player_name": "Ajayi",
-      "times_owned": 2,
-      "pct_owned": 6.5,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -18957,6 +18957,42 @@
     },
     {
       "gameweek": 6,
+      "player_id": 384,
+      "player_name": "Donnarumma",
+      "times_owned": 2,
+      "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
+      "player_id": 452,
+      "player_name": "Bruno G.",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
+      "player_id": 533,
+      "player_name": "Mukiele",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 6,
+      "player_id": 55,
+      "player_name": "Watkins",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 1,
+      "pct_captained": 3.2
+    },
+    {
+      "gameweek": 6,
       "player_id": 258,
       "player_name": "Castagne",
       "times_owned": 1,
@@ -18970,15 +19006,6 @@
       "player_name": "Justin",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
-      "player_id": 384,
-      "player_name": "Donnarumma",
-      "times_owned": 2,
-      "pct_owned": 6.5,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -19017,33 +19044,6 @@
       "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
-      "player_id": 452,
-      "player_name": "Bruno G.",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
-      "player_id": 533,
-      "player_name": "Mukiele",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 6,
-      "player_id": 55,
-      "player_name": "Watkins",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 1,
-      "pct_captained": 3.2
     },
     {
       "gameweek": 7,
@@ -19443,15 +19443,6 @@
     },
     {
       "gameweek": 7,
-      "player_id": 166,
-      "player_name": "N.Jackson",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 7,
       "player_id": 4,
       "player_name": "Gabriel",
       "times_owned": 3,
@@ -19506,6 +19497,15 @@
     },
     {
       "gameweek": 7,
+      "player_id": 166,
+      "player_name": "N.Jackson",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 7,
       "player_id": 453,
       "player_name": "Barnes",
       "times_owned": 4,
@@ -19533,15 +19533,6 @@
     },
     {
       "gameweek": 7,
-      "player_id": 268,
-      "player_name": "King",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 7,
       "player_id": 544,
       "player_name": "Xhaka",
       "times_owned": 1,
@@ -19555,6 +19546,15 @@
       "player_name": "Diop",
       "times_owned": 4,
       "pct_owned": 12.9,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 7,
+      "player_id": 268,
+      "player_name": "King",
+      "times_owned": 3,
+      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -19614,6 +19614,15 @@
     },
     {
       "gameweek": 7,
+      "player_id": 94,
+      "player_name": "Schade",
+      "times_owned": 2,
+      "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 7,
       "player_id": 204,
       "player_name": "Mitchell",
       "times_owned": 1,
@@ -19627,15 +19636,6 @@
       "player_name": "Wissa",
       "times_owned": 6,
       "pct_owned": 19.4,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 7,
-      "player_id": 94,
-      "player_name": "Schade",
-      "times_owned": 2,
-      "pct_owned": 6.5,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -19677,6 +19677,15 @@
     },
     {
       "gameweek": 7,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 7,
       "player_id": 539,
       "player_name": "O'Nien",
       "times_owned": 1,
@@ -19690,15 +19699,6 @@
       "player_name": "Vuskovic",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 7,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 3,
-      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -19749,33 +19749,6 @@
     },
     {
       "gameweek": 7,
-      "player_id": 233,
-      "player_name": "Mykolenko",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 7,
-      "player_id": 467,
-      "player_name": "Sels",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 7,
-      "player_id": 282,
-      "player_name": "Giles",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 7,
       "player_id": 332,
       "player_name": "Justin",
       "times_owned": 2,
@@ -19798,6 +19771,33 @@
       "player_name": "Ajayi",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 7,
+      "player_id": 233,
+      "player_name": "Mykolenko",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 7,
+      "player_id": 467,
+      "player_name": "Sels",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 7,
+      "player_id": 282,
+      "player_name": "Giles",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -19929,6 +19929,42 @@
     },
     {
       "gameweek": 7,
+      "player_id": 452,
+      "player_name": "Bruno G.",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 7,
+      "player_id": 533,
+      "player_name": "Mukiele",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 7,
+      "player_id": 55,
+      "player_name": "Watkins",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 1,
+      "pct_captained": 3.2
+    },
+    {
+      "gameweek": 7,
+      "player_id": 25,
+      "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 7,
       "player_id": 258,
       "player_name": "Castagne",
       "times_owned": 1,
@@ -19976,42 +20012,6 @@
       "gameweek": 7,
       "player_id": 316,
       "player_name": "Emersonn",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 7,
-      "player_id": 452,
-      "player_name": "Bruno G.",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 7,
-      "player_id": 533,
-      "player_name": "Mukiele",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 7,
-      "player_id": 55,
-      "player_name": "Watkins",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 1,
-      "pct_captained": 3.2
-    },
-    {
-      "gameweek": 7,
-      "player_id": 25,
-      "player_name": "Gy\u00f6keres",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -20397,15 +20397,6 @@
     },
     {
       "gameweek": 8,
-      "player_id": 166,
-      "player_name": "N.Jackson",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
       "player_id": 4,
       "player_name": "Gabriel",
       "times_owned": 3,
@@ -20460,6 +20451,15 @@
     },
     {
       "gameweek": 8,
+      "player_id": 166,
+      "player_name": "N.Jackson",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
       "player_id": 259,
       "player_name": "Diop",
       "times_owned": 5,
@@ -20505,6 +20505,15 @@
     },
     {
       "gameweek": 8,
+      "player_id": 544,
+      "player_name": "Xhaka",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
       "player_id": 229,
       "player_name": "Tarkowski",
       "times_owned": 4,
@@ -20518,15 +20527,6 @@
       "player_name": "King",
       "times_owned": 3,
       "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
-      "player_id": 544,
-      "player_name": "Xhaka",
-      "times_owned": 1,
-      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -20631,6 +20631,15 @@
     },
     {
       "gameweek": 8,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
       "player_id": 539,
       "player_name": "O'Nien",
       "times_owned": 1,
@@ -20653,15 +20662,6 @@
       "player_name": "Vuskovic",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 3,
-      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -20721,33 +20721,6 @@
     },
     {
       "gameweek": 8,
-      "player_id": 233,
-      "player_name": "Mykolenko",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
-      "player_id": 400,
-      "player_name": "Doku",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
-      "player_id": 282,
-      "player_name": "Giles",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
       "player_id": 332,
       "player_name": "Justin",
       "times_owned": 2,
@@ -20770,6 +20743,33 @@
       "player_name": "Ajayi",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
+      "player_id": 233,
+      "player_name": "Mykolenko",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
+      "player_id": 400,
+      "player_name": "Doku",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
+      "player_id": 282,
+      "player_name": "Giles",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -20910,51 +20910,6 @@
     },
     {
       "gameweek": 8,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
-      "player_id": 565,
-      "player_name": "M.Sangar\u00e9",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
-      "player_id": 316,
-      "player_name": "Emersonn",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 8,
       "player_id": 452,
       "player_name": "Bruno G.",
       "times_owned": 1,
@@ -20993,6 +20948,51 @@
       "gameweek": 8,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
+      "player_id": 565,
+      "player_name": "M.Sangar\u00e9",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
+      "player_id": 208,
+      "player_name": "Sarr",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 8,
+      "player_id": 316,
+      "player_name": "Emersonn",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -21486,15 +21486,6 @@
     },
     {
       "gameweek": 9,
-      "player_id": 268,
-      "player_name": "King",
-      "times_owned": 3,
-      "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 9,
       "player_id": 544,
       "player_name": "Xhaka",
       "times_owned": 1,
@@ -21508,6 +21499,15 @@
       "player_name": "Diop",
       "times_owned": 4,
       "pct_owned": 12.9,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 9,
+      "player_id": 268,
+      "player_name": "King",
+      "times_owned": 3,
+      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -21630,6 +21630,15 @@
     },
     {
       "gameweek": 9,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 9,
       "player_id": 539,
       "player_name": "O'Nien",
       "times_owned": 1,
@@ -21643,15 +21652,6 @@
       "player_name": "Vuskovic",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 9,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 3,
-      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -21711,6 +21711,33 @@
     },
     {
       "gameweek": 9,
+      "player_id": 332,
+      "player_name": "Justin",
+      "times_owned": 2,
+      "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 9,
+      "player_id": 627,
+      "player_name": "Barcola",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 9,
+      "player_id": 279,
+      "player_name": "Ajayi",
+      "times_owned": 2,
+      "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 9,
       "player_id": 233,
       "player_name": "Mykolenko",
       "times_owned": 1,
@@ -21742,33 +21769,6 @@
       "player_name": "Giles",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 9,
-      "player_id": 332,
-      "player_name": "Justin",
-      "times_owned": 2,
-      "pct_owned": 6.5,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 9,
-      "player_id": 627,
-      "player_name": "Barcola",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 9,
-      "player_id": 279,
-      "player_name": "Ajayi",
-      "times_owned": 2,
-      "pct_owned": 6.5,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -21891,42 +21891,6 @@
     },
     {
       "gameweek": 9,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 9,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 9,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 9,
-      "player_id": 316,
-      "player_name": "Emersonn",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 9,
       "player_id": 452,
       "player_name": "Bruno G.",
       "times_owned": 1,
@@ -21983,6 +21947,42 @@
       "gameweek": 9,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 9,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 9,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 9,
+      "player_id": 208,
+      "player_name": "Sarr",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 9,
+      "player_id": 316,
+      "player_name": "Emersonn",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -22485,10 +22485,19 @@
     },
     {
       "gameweek": 10,
-      "player_id": 268,
-      "player_name": "King",
-      "times_owned": 3,
-      "pct_owned": 9.7,
+      "player_id": 544,
+      "player_name": "Xhaka",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 10,
+      "player_id": 259,
+      "player_name": "Diop",
+      "times_owned": 4,
+      "pct_owned": 12.9,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -22503,19 +22512,10 @@
     },
     {
       "gameweek": 10,
-      "player_id": 544,
-      "player_name": "Xhaka",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 10,
-      "player_id": 259,
-      "player_name": "Diop",
-      "times_owned": 4,
-      "pct_owned": 12.9,
+      "player_id": 268,
+      "player_name": "King",
+      "times_owned": 3,
+      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -22638,6 +22638,15 @@
     },
     {
       "gameweek": 10,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 10,
       "player_id": 539,
       "player_name": "O'Nien",
       "times_owned": 1,
@@ -22651,15 +22660,6 @@
       "player_name": "Vuskovic",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 10,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 3,
-      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -22719,33 +22719,6 @@
     },
     {
       "gameweek": 10,
-      "player_id": 233,
-      "player_name": "Mykolenko",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 10,
-      "player_id": 400,
-      "player_name": "Doku",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 10,
-      "player_id": 467,
-      "player_name": "Sels",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 10,
       "player_id": 332,
       "player_name": "Justin",
       "times_owned": 2,
@@ -22768,6 +22741,33 @@
       "player_name": "Ajayi",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 10,
+      "player_id": 233,
+      "player_name": "Mykolenko",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 10,
+      "player_id": 400,
+      "player_name": "Doku",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 10,
+      "player_id": 467,
+      "player_name": "Sels",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -22881,42 +22881,6 @@
     },
     {
       "gameweek": 10,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 10,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 10,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 10,
-      "player_id": 316,
-      "player_name": "Emersonn",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 10,
       "player_id": 452,
       "player_name": "Bruno G.",
       "times_owned": 1,
@@ -22982,6 +22946,42 @@
       "gameweek": 10,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 10,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 10,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 10,
+      "player_id": 208,
+      "player_name": "Sarr",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 10,
+      "player_id": 316,
+      "player_name": "Emersonn",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -23394,15 +23394,6 @@
     },
     {
       "gameweek": 11,
-      "player_id": 236,
-      "player_name": "Dewsbury-Hall",
-      "times_owned": 5,
-      "pct_owned": 16.1,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 11,
       "player_id": 4,
       "player_name": "Gabriel",
       "times_owned": 3,
@@ -23416,6 +23407,15 @@
       "player_name": "B.Fernandes",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 11,
+      "player_id": 236,
+      "player_name": "Dewsbury-Hall",
+      "times_owned": 5,
+      "pct_owned": 16.1,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -23493,6 +23493,15 @@
     },
     {
       "gameweek": 11,
+      "player_id": 259,
+      "player_name": "Diop",
+      "times_owned": 4,
+      "pct_owned": 12.9,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 11,
       "player_id": 268,
       "player_name": "King",
       "times_owned": 3,
@@ -23506,15 +23515,6 @@
       "player_name": "Calvert-Lewin",
       "times_owned": 3,
       "pct_owned": 9.7,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 11,
-      "player_id": 259,
-      "player_name": "Diop",
-      "times_owned": 4,
-      "pct_owned": 12.9,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -23637,6 +23637,15 @@
     },
     {
       "gameweek": 11,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 11,
       "player_id": 539,
       "player_name": "O'Nien",
       "times_owned": 1,
@@ -23650,15 +23659,6 @@
       "player_name": "Vuskovic",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 11,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 3,
-      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -23718,33 +23718,6 @@
     },
     {
       "gameweek": 11,
-      "player_id": 233,
-      "player_name": "Mykolenko",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 11,
-      "player_id": 400,
-      "player_name": "Doku",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 11,
-      "player_id": 467,
-      "player_name": "Sels",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 11,
       "player_id": 5,
       "player_name": "J.Timber",
       "times_owned": 1,
@@ -23776,6 +23749,33 @@
       "player_name": "Ajayi",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 11,
+      "player_id": 233,
+      "player_name": "Mykolenko",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 11,
+      "player_id": 400,
+      "player_name": "Doku",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 11,
+      "player_id": 467,
+      "player_name": "Sels",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -23898,42 +23898,6 @@
     },
     {
       "gameweek": 11,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 11,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 11,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 11,
-      "player_id": 316,
-      "player_name": "Emersonn",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 11,
       "player_id": 452,
       "player_name": "Bruno G.",
       "times_owned": 1,
@@ -23999,6 +23963,42 @@
       "gameweek": 11,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 11,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 11,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 11,
+      "player_id": 208,
+      "player_name": "Sarr",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 11,
+      "player_id": 316,
+      "player_name": "Emersonn",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -24384,15 +24384,6 @@
     },
     {
       "gameweek": 12,
-      "player_id": 236,
-      "player_name": "Dewsbury-Hall",
-      "times_owned": 4,
-      "pct_owned": 12.9,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 12,
       "player_id": 4,
       "player_name": "Gabriel",
       "times_owned": 3,
@@ -24442,6 +24433,15 @@
       "player_name": "Hughes",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 12,
+      "player_id": 236,
+      "player_name": "Dewsbury-Hall",
+      "times_owned": 4,
+      "pct_owned": 12.9,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -24546,8 +24546,8 @@
     },
     {
       "gameweek": 12,
-      "player_id": 204,
-      "player_name": "Mitchell",
+      "player_id": 60,
+      "player_name": "Hill",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -24555,8 +24555,8 @@
     },
     {
       "gameweek": 12,
-      "player_id": 60,
-      "player_name": "Hill",
+      "player_id": 204,
+      "player_name": "Mitchell",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -24618,6 +24618,15 @@
     },
     {
       "gameweek": 12,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 12,
       "player_id": 504,
       "player_name": "Vuskovic",
       "times_owned": 2,
@@ -24640,15 +24649,6 @@
       "player_name": "Kostoulas",
       "times_owned": 4,
       "pct_owned": 12.9,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 12,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 3,
-      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -24699,33 +24699,6 @@
     },
     {
       "gameweek": 12,
-      "player_id": 233,
-      "player_name": "Mykolenko",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 12,
-      "player_id": 400,
-      "player_name": "Doku",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 12,
-      "player_id": 467,
-      "player_name": "Sels",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 12,
       "player_id": 5,
       "player_name": "J.Timber",
       "times_owned": 1,
@@ -24757,6 +24730,33 @@
       "player_name": "Ajayi",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 12,
+      "player_id": 233,
+      "player_name": "Mykolenko",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 12,
+      "player_id": 400,
+      "player_name": "Doku",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 12,
+      "player_id": 467,
+      "player_name": "Sels",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -24888,42 +24888,6 @@
     },
     {
       "gameweek": 12,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 12,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 12,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 12,
-      "player_id": 316,
-      "player_name": "Emersonn",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 12,
       "player_id": 452,
       "player_name": "Bruno G.",
       "times_owned": 1,
@@ -24980,6 +24944,42 @@
       "gameweek": 12,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 12,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 12,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 12,
+      "player_id": 208,
+      "player_name": "Sarr",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 12,
+      "player_id": 316,
+      "player_name": "Emersonn",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -25383,15 +25383,6 @@
     },
     {
       "gameweek": 13,
-      "player_id": 236,
-      "player_name": "Dewsbury-Hall",
-      "times_owned": 4,
-      "pct_owned": 12.9,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 13,
       "player_id": 4,
       "player_name": "Gabriel",
       "times_owned": 3,
@@ -25432,6 +25423,15 @@
       "player_name": "Hughes",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 13,
+      "player_id": 236,
+      "player_name": "Dewsbury-Hall",
+      "times_owned": 4,
+      "pct_owned": 12.9,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -25491,24 +25491,6 @@
     },
     {
       "gameweek": 13,
-      "player_id": 204,
-      "player_name": "Mitchell",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 13,
-      "player_id": 249,
-      "player_name": "Barry",
-      "times_owned": 4,
-      "pct_owned": 12.9,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 13,
       "player_id": 94,
       "player_name": "Schade",
       "times_owned": 1,
@@ -25522,6 +25504,24 @@
       "player_name": "Hill",
       "times_owned": 1,
       "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 13,
+      "player_id": 204,
+      "player_name": "Mitchell",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 13,
+      "player_id": 249,
+      "player_name": "Barry",
+      "times_owned": 4,
+      "pct_owned": 12.9,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -25590,6 +25590,15 @@
     },
     {
       "gameweek": 13,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 13,
       "player_id": 504,
       "player_name": "Vuskovic",
       "times_owned": 2,
@@ -25603,15 +25612,6 @@
       "player_name": "O'Nien",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 13,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 3,
-      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -25646,24 +25646,6 @@
       "gameweek": 13,
       "player_id": 412,
       "player_name": "Lammens",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 13,
-      "player_id": 233,
-      "player_name": "Mykolenko",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 13,
-      "player_id": 400,
-      "player_name": "Doku",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -25711,6 +25693,24 @@
       "player_name": "Ajayi",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 13,
+      "player_id": 233,
+      "player_name": "Mykolenko",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 13,
+      "player_id": 400,
+      "player_name": "Doku",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -25842,42 +25842,6 @@
     },
     {
       "gameweek": 13,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 13,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 13,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 13,
-      "player_id": 316,
-      "player_name": "Emersonn",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 13,
       "player_id": 452,
       "player_name": "Bruno G.",
       "times_owned": 1,
@@ -25934,6 +25898,42 @@
       "gameweek": 13,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 13,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 13,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 13,
+      "player_id": 208,
+      "player_name": "Sarr",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 13,
+      "player_id": 316,
+      "player_name": "Emersonn",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -26328,15 +26328,6 @@
     },
     {
       "gameweek": 14,
-      "player_id": 236,
-      "player_name": "Dewsbury-Hall",
-      "times_owned": 5,
-      "pct_owned": 16.1,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 14,
       "player_id": 4,
       "player_name": "Gabriel",
       "times_owned": 3,
@@ -26386,6 +26377,15 @@
       "player_name": "Hughes",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 14,
+      "player_id": 236,
+      "player_name": "Dewsbury-Hall",
+      "times_owned": 5,
+      "pct_owned": 16.1,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -26526,6 +26526,15 @@
     },
     {
       "gameweek": 14,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 3,
+      "pct_owned": 9.7,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 14,
       "player_id": 504,
       "player_name": "Vuskovic",
       "times_owned": 2,
@@ -26539,15 +26548,6 @@
       "player_name": "O'Nien",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 14,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 3,
-      "pct_owned": 9.7,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -26598,33 +26598,6 @@
     },
     {
       "gameweek": 14,
-      "player_id": 233,
-      "player_name": "Mykolenko",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 14,
-      "player_id": 400,
-      "player_name": "Doku",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 14,
-      "player_id": 467,
-      "player_name": "Sels",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 14,
       "player_id": 5,
       "player_name": "J.Timber",
       "times_owned": 1,
@@ -26665,6 +26638,33 @@
       "player_name": "Ajayi",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 14,
+      "player_id": 233,
+      "player_name": "Mykolenko",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 14,
+      "player_id": 400,
+      "player_name": "Doku",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 14,
+      "player_id": 467,
+      "player_name": "Sels",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -26796,51 +26796,6 @@
     },
     {
       "gameweek": 14,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 14,
-      "player_id": 332,
-      "player_name": "Justin",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 14,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 14,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 14,
-      "player_id": 316,
-      "player_name": "Emersonn",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 14,
       "player_id": 452,
       "player_name": "Bruno G.",
       "times_owned": 1,
@@ -26897,6 +26852,51 @@
       "gameweek": 14,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 14,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 14,
+      "player_id": 332,
+      "player_name": "Justin",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 14,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 14,
+      "player_id": 208,
+      "player_name": "Sarr",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 14,
+      "player_id": 316,
+      "player_name": "Emersonn",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -27129,15 +27129,6 @@
     },
     {
       "gameweek": 15,
-      "player_id": 60,
-      "player_name": "Hill",
-      "times_owned": 5,
-      "pct_owned": 16.1,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
       "player_id": 87,
       "player_name": "Ajer",
       "times_owned": 2,
@@ -27160,6 +27151,15 @@
       "player_name": "Isak",
       "times_owned": 10,
       "pct_owned": 32.3,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 60,
+      "player_name": "Hill",
+      "times_owned": 5,
+      "pct_owned": 16.1,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -27291,24 +27291,6 @@
     },
     {
       "gameweek": 15,
-      "player_id": 236,
-      "player_name": "Dewsbury-Hall",
-      "times_owned": 4,
-      "pct_owned": 12.9,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 305,
-      "player_name": "Davis",
-      "times_owned": 2,
-      "pct_owned": 6.5,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
       "player_id": 4,
       "player_name": "Gabriel",
       "times_owned": 4,
@@ -27356,6 +27338,24 @@
       "gameweek": 15,
       "player_id": 212,
       "player_name": "Hughes",
+      "times_owned": 2,
+      "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 236,
+      "player_name": "Dewsbury-Hall",
+      "times_owned": 4,
+      "pct_owned": 12.9,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 305,
+      "player_name": "Davis",
       "times_owned": 2,
       "pct_owned": 6.5,
       "times_captained": 0,
@@ -27417,8 +27417,8 @@
     },
     {
       "gameweek": 15,
-      "player_id": 204,
-      "player_name": "Mitchell",
+      "player_id": 15,
+      "player_name": "\u00d8degaard",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -27426,8 +27426,8 @@
     },
     {
       "gameweek": 15,
-      "player_id": 15,
-      "player_name": "\u00d8degaard",
+      "player_id": 204,
+      "player_name": "Mitchell",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -27498,6 +27498,15 @@
     },
     {
       "gameweek": 15,
+      "player_id": 572,
+      "player_name": "Tzolakis",
+      "times_owned": 2,
+      "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
       "player_id": 237,
       "player_name": "Ndiaye",
       "times_owned": 1,
@@ -27511,15 +27520,6 @@
       "player_name": "O'Nien",
       "times_owned": 1,
       "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 572,
-      "player_name": "Tzolakis",
-      "times_owned": 2,
-      "pct_owned": 6.5,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -27554,24 +27554,6 @@
       "gameweek": 15,
       "player_id": 412,
       "player_name": "Lammens",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 169,
-      "player_name": "Mheuka",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 306,
-      "player_name": "Greaves",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -27619,6 +27601,24 @@
       "player_name": "Ajayi",
       "times_owned": 2,
       "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 169,
+      "player_name": "Mheuka",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 306,
+      "player_name": "Greaves",
+      "times_owned": 1,
+      "pct_owned": 3.2,
       "times_captained": 0,
       "pct_captained": 0.0
     },
@@ -27678,6 +27678,15 @@
     },
     {
       "gameweek": 15,
+      "player_id": 418,
+      "player_name": "Maguire",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
       "player_id": 98,
       "player_name": "Janelt",
       "times_owned": 1,
@@ -27689,15 +27698,6 @@
       "gameweek": 15,
       "player_id": 387,
       "player_name": "O'Reilly",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 418,
-      "player_name": "Maguire",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -27743,60 +27743,6 @@
       "gameweek": 15,
       "player_id": 350,
       "player_name": "A.Becker",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 258,
-      "player_name": "Castagne",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 332,
-      "player_name": "Justin",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 464,
-      "player_name": "Wissa",
-      "times_owned": 2,
-      "pct_owned": 6.5,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 358,
-      "player_name": "Kerkez",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 208,
-      "player_name": "Sarr",
-      "times_owned": 1,
-      "pct_owned": 3.2,
-      "times_captained": 0,
-      "pct_captained": 0.0
-    },
-    {
-      "gameweek": 15,
-      "player_id": 316,
-      "player_name": "Emersonn",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -27869,6 +27815,60 @@
       "gameweek": 15,
       "player_id": 25,
       "player_name": "Gy\u00f6keres",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 258,
+      "player_name": "Castagne",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 332,
+      "player_name": "Justin",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 464,
+      "player_name": "Wissa",
+      "times_owned": 2,
+      "pct_owned": 6.5,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 358,
+      "player_name": "Kerkez",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 208,
+      "player_name": "Sarr",
+      "times_owned": 1,
+      "pct_owned": 3.2,
+      "times_captained": 0,
+      "pct_captained": 0.0
+    },
+    {
+      "gameweek": 15,
+      "player_id": 316,
+      "player_name": "Emersonn",
       "times_owned": 1,
       "pct_owned": 3.2,
       "times_captained": 0,
@@ -29493,13 +29493,13 @@
     {
       "gameweek": 15,
       "top_scorer": "nawaf alkhamis",
-      "top_score": 88,
-      "bottom_scorer": "Ali Alkhamees",
-      "bottom_score": 28,
-      "biggest_riser": "nawaf alkhamis",
-      "riser_places_gained": 5.0,
+      "top_score": 91,
+      "bottom_scorer": "Homoud Alkhalifah",
+      "bottom_score": 32,
+      "biggest_riser": "Abdullah Alsultan",
+      "riser_places_gained": 6.0,
       "biggest_faller": "Ali Alkhamees",
-      "faller_places_lost": 7.0,
+      "faller_places_lost": 6.0,
       "best_captain_manager": "Madi Alkhamis",
       "best_captain_player": "N.Jackson",
       "best_captain_points": 40,
@@ -29507,16 +29507,16 @@
       "worst_captain_player": "Marmoush",
       "worst_captain_points": 2,
       "most_wasted_bench_manager": "Abdullah Alsultan",
-      "wasted_bench_points": 26,
+      "wasted_bench_points": 20,
       "value_king_manager": "Saud Alkhamis",
       "value_king_value": 104.1,
       "value_laggard_manager": "Abdullah Alkhames",
       "value_laggard_value": 98.2,
       "chip_master_manager": "Meshary Abdullah",
       "chip_master_chip": "freehit",
-      "chip_master_score": 41.0,
+      "chip_master_score": 40.0,
       "no_chip_warrior_manager": "nawaf alkhamis",
-      "no_chip_warrior_score": 88,
+      "no_chip_warrior_score": 91,
       "sharpest_trader_manager": "nawaf alkhamis",
       "sharpest_trader_net_impact": 11.0,
       "sharpest_trader_players_in": "Mateta",
@@ -29611,10 +29611,10 @@
       "team_name": "20 Times",
       "total_transfers": 12,
       "total_transfer_cost": 4,
-      "best_overall_rank": 126456,
+      "best_overall_rank": 138233,
       "gameweeks_tracked": 15,
       "current_team_value": 103.7,
-      "current_cumulative_points": 953,
+      "current_cumulative_points": 955,
       "current_league_rank": 1
     },
     {
@@ -29623,7 +29623,7 @@
       "team_name": "Stockfish",
       "total_transfers": 12,
       "total_transfer_cost": 0,
-      "best_overall_rank": 179344,
+      "best_overall_rank": 209467,
       "gameweeks_tracked": 15,
       "current_team_value": 103.5,
       "current_cumulative_points": 945,
@@ -29650,7 +29650,7 @@
       "best_overall_rank": 5446,
       "gameweeks_tracked": 15,
       "current_team_value": 104.1,
-      "current_cumulative_points": 926,
+      "current_cumulative_points": 934,
       "current_league_rank": 4
     },
     {
@@ -29659,7 +29659,7 @@
       "team_name": "Totti",
       "total_transfers": 13,
       "total_transfer_cost": 0,
-      "best_overall_rank": 383902,
+      "best_overall_rank": 432333,
       "gameweeks_tracked": 15,
       "current_team_value": 100.0,
       "current_cumulative_points": 925,
@@ -29690,6 +29690,18 @@
       "current_league_rank": 7
     },
     {
+      "entry_id": 4224105,
+      "manager_name": "Ali Alkhamees",
+      "team_name": "\u0627\u0645\u0628\u0631\u0627\u0637\u0648\u0631 \u0627\u0644\u0634\u0645\u0633",
+      "total_transfers": 14,
+      "total_transfer_cost": 0,
+      "best_overall_rank": 193190,
+      "gameweeks_tracked": 15,
+      "current_team_value": 101.4,
+      "current_cumulative_points": 917,
+      "current_league_rank": 8
+    },
+    {
       "entry_id": 2180361,
       "manager_name": "Thamer Alhumaidhi",
       "team_name": "Bo Ya3qoub",
@@ -29699,18 +29711,6 @@
       "gameweeks_tracked": 15,
       "current_team_value": 102.5,
       "current_cumulative_points": 916,
-      "current_league_rank": 8
-    },
-    {
-      "entry_id": 4224105,
-      "manager_name": "Ali Alkhamees",
-      "team_name": "\u0627\u0645\u0628\u0631\u0627\u0637\u0648\u0631 \u0627\u0644\u0634\u0645\u0633",
-      "total_transfers": 14,
-      "total_transfer_cost": 0,
-      "best_overall_rank": 193190,
-      "gameweeks_tracked": 15,
-      "current_team_value": 101.4,
-      "current_cumulative_points": 909,
       "current_league_rank": 9
     },
     {
@@ -29722,8 +29722,20 @@
       "best_overall_rank": 687587,
       "gameweeks_tracked": 15,
       "current_team_value": 103.4,
-      "current_cumulative_points": 899,
+      "current_cumulative_points": 905,
       "current_league_rank": 10
+    },
+    {
+      "entry_id": 677433,
+      "manager_name": "Abdulaziz Al Khamees",
+      "team_name": "Bos3yid X11",
+      "total_transfers": 15,
+      "total_transfer_cost": 8,
+      "best_overall_rank": 766402,
+      "gameweeks_tracked": 15,
+      "current_team_value": 103.3,
+      "current_cumulative_points": 887,
+      "current_league_rank": 11
     },
     {
       "entry_id": 3393908,
@@ -29735,18 +29747,6 @@
       "gameweeks_tracked": 15,
       "current_team_value": 102.0,
       "current_cumulative_points": 884,
-      "current_league_rank": 11
-    },
-    {
-      "entry_id": 677433,
-      "manager_name": "Abdulaziz Al Khamees",
-      "team_name": "Bos3yid X11",
-      "total_transfers": 15,
-      "total_transfer_cost": 8,
-      "best_overall_rank": 766402,
-      "gameweeks_tracked": 15,
-      "current_team_value": 103.3,
-      "current_cumulative_points": 879,
       "current_league_rank": 12
     },
     {
@@ -29774,18 +29774,6 @@
       "current_league_rank": 14
     },
     {
-      "entry_id": 3947636,
-      "manager_name": "nawaf alkhamis",
-      "team_name": "madrak$hesale7",
-      "total_transfers": 16,
-      "total_transfer_cost": 24,
-      "best_overall_rank": 759785,
-      "gameweeks_tracked": 15,
-      "current_team_value": 101.7,
-      "current_cumulative_points": 861,
-      "current_league_rank": 15
-    },
-    {
       "entry_id": 70811,
       "manager_name": "Madi Alkhamis",
       "team_name": "\u0627\u0644\u0642\u0635\u064a\u0639\u0629 \u064a\u0648\u0646\u0627\u064a\u062a\u062f",
@@ -29794,7 +29782,19 @@
       "best_overall_rank": 96782,
       "gameweeks_tracked": 15,
       "current_team_value": 102.4,
-      "current_cumulative_points": 859,
+      "current_cumulative_points": 867,
+      "current_league_rank": 15
+    },
+    {
+      "entry_id": 3947636,
+      "manager_name": "nawaf alkhamis",
+      "team_name": "madrak$hesale7",
+      "total_transfers": 16,
+      "total_transfer_cost": 24,
+      "best_overall_rank": 759785,
+      "gameweeks_tracked": 15,
+      "current_team_value": 101.7,
+      "current_cumulative_points": 864,
       "current_league_rank": 16
     },
     {
@@ -29810,6 +29810,18 @@
       "current_league_rank": 17
     },
     {
+      "entry_id": 6397101,
+      "manager_name": "Abdullah Alsultan",
+      "team_name": "Abdullah Alsultan",
+      "total_transfers": 12,
+      "total_transfer_cost": 0,
+      "best_overall_rank": 2225445,
+      "gameweeks_tracked": 15,
+      "current_team_value": 103.2,
+      "current_cumulative_points": 856,
+      "current_league_rank": 18
+    },
+    {
       "entry_id": 7774505,
       "manager_name": "Naser Alkhamees",
       "team_name": "Naser",
@@ -29819,7 +29831,7 @@
       "gameweeks_tracked": 15,
       "current_team_value": 100.5,
       "current_cumulative_points": 854,
-      "current_league_rank": 18
+      "current_league_rank": 19
     },
     {
       "entry_id": 3205884,
@@ -29831,18 +29843,6 @@
       "gameweeks_tracked": 15,
       "current_team_value": 102.6,
       "current_cumulative_points": 852,
-      "current_league_rank": 19
-    },
-    {
-      "entry_id": 6397101,
-      "manager_name": "Abdullah Alsultan",
-      "team_name": "Abdullah Alsultan",
-      "total_transfers": 12,
-      "total_transfer_cost": 0,
-      "best_overall_rank": 2305575,
-      "gameweeks_tracked": 15,
-      "current_team_value": 103.2,
-      "current_cumulative_points": 850,
       "current_league_rank": 20
     },
     {
@@ -29866,7 +29866,7 @@
       "best_overall_rank": 691183,
       "gameweeks_tracked": 15,
       "current_team_value": 103.2,
-      "current_cumulative_points": 838,
+      "current_cumulative_points": 844,
       "current_league_rank": 22
     },
     {
@@ -29878,20 +29878,8 @@
       "best_overall_rank": 2274730,
       "gameweeks_tracked": 15,
       "current_team_value": 100.3,
-      "current_cumulative_points": 836,
+      "current_cumulative_points": 840,
       "current_league_rank": 23
-    },
-    {
-      "entry_id": 4949682,
-      "manager_name": "Meshary Abdullah",
-      "team_name": "mshary",
-      "total_transfers": 13,
-      "total_transfer_cost": 4,
-      "best_overall_rank": 1516623,
-      "gameweeks_tracked": 15,
-      "current_team_value": 102.1,
-      "current_cumulative_points": 810,
-      "current_league_rank": 24
     },
     {
       "entry_id": 1272313,
@@ -29902,7 +29890,19 @@
       "best_overall_rank": 1841697,
       "gameweeks_tracked": 15,
       "current_team_value": 101.3,
-      "current_cumulative_points": 806,
+      "current_cumulative_points": 824,
+      "current_league_rank": 24
+    },
+    {
+      "entry_id": 4949682,
+      "manager_name": "Meshary Abdullah",
+      "team_name": "mshary",
+      "total_transfers": 13,
+      "total_transfer_cost": 4,
+      "best_overall_rank": 1516623,
+      "gameweeks_tracked": 15,
+      "current_team_value": 102.1,
+      "current_cumulative_points": 809,
       "current_league_rank": 25
     },
     {
@@ -29926,7 +29926,7 @@
       "best_overall_rank": 4673927,
       "gameweeks_tracked": 15,
       "current_team_value": 100.8,
-      "current_cumulative_points": 762,
+      "current_cumulative_points": 764,
       "current_league_rank": 27
     },
     {
@@ -29938,8 +29938,20 @@
       "best_overall_rank": 6963787,
       "gameweeks_tracked": 14,
       "current_team_value": 99.5,
-      "current_cumulative_points": 680,
+      "current_cumulative_points": 681,
       "current_league_rank": 28
+    },
+    {
+      "entry_id": 2948045,
+      "manager_name": "Abdullah Alkhamees",
+      "team_name": "Nerds FC",
+      "total_transfers": 0,
+      "total_transfer_cost": 0,
+      "best_overall_rank": 4087187,
+      "gameweeks_tracked": 15,
+      "current_team_value": 98.2,
+      "current_cumulative_points": 643,
+      "current_league_rank": 29
     },
     {
       "entry_id": 10108289,
@@ -29947,11 +29959,11 @@
       "team_name": "samixmanutd1234",
       "total_transfers": 4,
       "total_transfer_cost": 0,
-      "best_overall_rank": 9464519,
+      "best_overall_rank": 9549562,
       "gameweeks_tracked": 13,
       "current_team_value": 100.4,
       "current_cumulative_points": 634,
-      "current_league_rank": 29
+      "current_league_rank": 30
     },
     {
       "entry_id": 7667973,
@@ -29963,18 +29975,6 @@
       "gameweeks_tracked": 15,
       "current_team_value": 98.2,
       "current_cumulative_points": 631,
-      "current_league_rank": 30
-    },
-    {
-      "entry_id": 2948045,
-      "manager_name": "Abdullah Alkhamees",
-      "team_name": "Nerds FC",
-      "total_transfers": 0,
-      "total_transfer_cost": 0,
-      "best_overall_rank": 4087187,
-      "gameweeks_tracked": 15,
-      "current_team_value": 98.2,
-      "current_cumulative_points": 630,
       "current_league_rank": 31
     }
   ],
